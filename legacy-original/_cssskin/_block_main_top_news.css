@@ -1,0 +1,14 @@
+@charset "UTF-8";
+
+.cssskin-_block_main_top_news .set-l {
+  width: 8% !important;
+}
+
+.cssskin-_block_main_top_news .set-r {
+  width: 90% !important;
+}
+
+.cssskin-_block_main_top_news h4 {
+  line-height: 1.4;
+}
+

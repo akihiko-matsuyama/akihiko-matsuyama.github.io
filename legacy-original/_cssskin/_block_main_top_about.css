@@ -1,0 +1,19 @@
+@charset "utf-8";
+
+.cssskin-_block_main_top_about .set-l {
+  width: 55% !important;
+}
+
+.cssskin-_block_main_top_about .set-r {
+  width: 35% !important;
+}
+
+.cssskin-_block_main_top_about p {
+  color: #333;
+}
+
+.cssskin-_block_main_top_about address {
+  font-style: italic !important;
+  margin-top: 70px;
+}
+

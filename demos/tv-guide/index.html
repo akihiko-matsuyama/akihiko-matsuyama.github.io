@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="福岡・近畿・中部・東京の地上波とBSのテレビ番組表。">
+<title>広告なしテレビ番組表</title>
+<link rel="stylesheet" href="style.css">
+<script src="guide.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap brand"><span class="tv" aria-hidden="true">▰</span>テレビ番組表</div></header>
+<main class="wrap">
+  <h1>広告なしテレビ番組表</h1>
+  <div class="controls">
+    <fieldset><legend>地域</legend><div id="regions" class="choices"></div></fieldset>
+    <fieldset id="pref-field" hidden><legend>府県</legend><select id="pref" aria-label="府県"></select></fieldset>
+    <fieldset><legend>放送</legend><div id="broadcast" class="choices"></div></fieldset>
+    <fieldset><legend>日付（日本時間）</legend><div class="date-controls"><input type="date" id="date" aria-label="日付"><button id="today" type="button">現在±12時間</button></div></fieldset>
+  </div>
+  <section class="panel">
+    <div class="panel-head"><div><p id="date-label"></p><h2 id="selection"></h2></div><div class="guide-actions"><p id="coverage" role="status"></p><button id="now" type="button" hidden>現在の時間帯</button></div></div>
+    <ul id="genre-legend" aria-label="番組ジャンルの凡例"></ul>
+    <div id="guide-notice" role="status"></div>
+    <div id="guide-map" role="region" aria-label="番組表。縦に時刻、横に放送局" tabindex="0"></div>
+  </section>
+  <footer>自動取得データ提供元 <a href="https://epg.pw/xmltv.html?lang=en">EPG.PW</a>・<a href="https://www.nhk.jp/timetable/">NHK番組表</a>・<a href="https://github.com/dbghelp/JCOM-TV-EPG">JCOM-TV-EPG</a></footer>
+  <dialog id="programme-dialog" aria-labelledby="programme-title">
+    <p id="programme-meta"></p>
+    <h2 id="programme-title"></h2>
+    <form method="dialog"><button autofocus>閉じる</button></form>
+  </dialog>
+</main>
+</body>
+</html>

@@ -1,0 +1,25 @@
+.legacy-site-banner {
+  background: #f0f5fa;
+  border-bottom: 1px solid #d5dfea;
+  color: #102544;
+  font: 14px/1.5 system-ui, -apple-system, "Hiragino Sans", sans-serif;
+}
+
+.legacy-site-banner-inner {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem 1rem;
+  max-width: 980px;
+  margin-inline: auto;
+  padding: .45rem 1rem;
+}
+
+.legacy-site-banner strong { font-weight: 650; }
+.legacy-site-banner a { color: #224f80; text-decoration: underline; }
+.legacy-site-banner a:focus-visible { outline: 2px solid #3373b3; outline-offset: 3px; }
+
+@media print {
+  .legacy-site-banner { display: none; }
+}

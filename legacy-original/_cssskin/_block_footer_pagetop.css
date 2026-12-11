@@ -1,0 +1,11 @@
+@charset "utf-8";
+
+.cssskin-_block_footer_pagetop .col-1 {
+  width: 980px;
+  margin: 0 auto;
+}
+
+.cssskin-_block_footer_pagetop p {
+  padding-bottom: 0px;
+}
+

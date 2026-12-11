@@ -1,0 +1,38 @@
+@charset "utf-8";
+
+.cssskin-_block_main_top_works p {
+  font-size: 90%;
+  line-height: 1.6;
+}
+
+.cssskin-_block_main_top_works p.lead {
+  color: #555;
+  font-size: 110%;
+  padding-bottom: 5px;
+}
+
+.cssskin-_block_main_top_works .set-1 {
+  width: 204px !important;
+  padding: 0px !important;
+}
+
+.cssskin-_block_main_top_works .set-2 {
+  width: 204px !important;
+  padding: 0 0 0 36px !important;
+}
+
+.cssskin-_block_main_top_works .set-3 {
+  width: 204px !important;
+  padding: 0 0 0 36px !important;
+}
+
+.cssskin-_block_main_top_works .set-4 {
+  width: 204px !important;
+  padding: 0 0 0 36px !important;
+}
+
+.cssskin-_block_main_top_works .table {
+  margin-bottom: 30px;
+  table-layout: auto;
+}
+

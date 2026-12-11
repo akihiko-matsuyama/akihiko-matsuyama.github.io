@@ -1,0 +1,11 @@
+@charset "utf-8";
+
+.cssskin-_block_billboard  {
+  width: 980px !important;
+  margin: 0 auto !important;
+}
+
+.cssskin-_block_billboard h2 {
+  padding-bottom: 0px;
+}
+
